@@ -1,0 +1,14 @@
+name: ship-ci
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+  checks: read
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
